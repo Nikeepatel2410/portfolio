@@ -48,16 +48,23 @@ const Experience = () => {
           Experience
         </Typography>
         <GreenCard
-          position="System Engineer"
-          duration="June 2022 - Sept 2023"
-          company="📍Infosys (Mysore)"
-          skill="Html, Css, JavaScript, Java, React.js, Jmeter, Selenium, SoapUI, RestAssured, LoadRunner"
+          position="Software Devloper"
+          duration="Apr 2025 - Present"
+          company="📍RK Innovate (Gandhinagar)"
+          skill="React.js, JavaScript, Redux, Typescript, React Router, Material UI, Tailwind CSS"
         />
+
         <GreenCard
           position="Software Devloper"
           duration="Oct 2023 - Dec 2024"
           company="📍Trusted Communities Organizations (Gandhinagar)"
           skill="React.js, JavaScript, Redux, Typescript, Sql, Medplum, Fihr, React Router"
+        />
+        <GreenCard
+          position="System Engineer"
+          duration="June 2022 - Sept 2023"
+          company="📍Infosys (Mysore)"
+          skill="Html, Css, JavaScript, Java, React.js, Jmeter, Selenium, SoapUI, RestAssured, LoadRunner"
         />
       </Box>
     </Container>

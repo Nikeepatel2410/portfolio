@@ -27,7 +27,7 @@ const GreenCard = ({ position, company, skill, duration }) => {
           <Grid2 item size={3}>
             <Typography
               sx={{
-                fontFamily: "Satisfy, cursive",
+                fontFamily: "Satisfy",
                 fontWeight: "bold",
                 fontSize: "1.5rem",
                 lineHeight: "2rem",
